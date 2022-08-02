@@ -1,6 +1,6 @@
 To participate in the ManiSkill2022 challenge, please register on the [challenge website](https://sapien.ucsd.edu/challenges/maniskill/2022/). After registering an account, [create/join a team](https://sapien.ucsd.edu/challenges/maniskill/challenges/ms2022/team). After creating/joining a team, you will be allowed to create submissions.
 
-To submit to the challenge, you need to submit a URL to their docker images which contain their codes as well as model weights. Before submitting however, you should test the submission docker locally. Instructions for local evaluation and online submission are provided below.
+To submit to the challenge, you need to submit a URL to your docker image which contains your code as well as model weights. Before submitting however, you should test the submission docker locally. Instructions for local evaluation and online submission are provided below.
 
 In brief, you need to:
 

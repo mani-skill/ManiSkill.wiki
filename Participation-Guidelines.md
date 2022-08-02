@@ -46,7 +46,7 @@ RUN conda install pytorch==1.11.0 torchvision==0.12.0 cudatoolkit=11.3 -c pytorc
 COPY ${YOUR_CODES_AND_WEIGHTS_IN_HOST} ${YOUR_CODES_AND_WEIGHTS_IN_CONTAINER}
 ENV PYTHONPATH ${YOUR_CODES_AND_WEIGHTS_IN_CONTAINER}:$PYTHONPATH
 ```
-Note that we use PyTorch 1.11.0. This is because 1.12.0 has a bug: https://github.com/pytorch/pytorch/issues/80809.
+Note that we use PyTorch 1.11.0. This is because 1.12.0 has an [issue](https://github.com/pytorch/pytorch/issues/80809).
 
 With the Dockerfile ready, you can build your submission docker image.
 

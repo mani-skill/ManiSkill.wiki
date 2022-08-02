@@ -74,12 +74,12 @@ Run the following script to test your docker image locally. If this works, it is
 ```bash
 DOCKER_IMAGE=maniskill2022-submission
 docker run -d --rm --gpus all --name maniskill2022-evaluation \
-    -v ${ABSOLUTE_PATH_TO_ManiSkill2022}:/root/ManiSkill2022 \
+    -v ${ABSOLUTE_PATH_TO_ManiSkill2}:/root/ManiSkill2 \
     ${DOCKER_IMAGE}
 # Interactive debug
 docker exec -it maniskill2022-evaluation /bin/bash
 # Or run evaluation
-docker exec -it maniskill2022-evaluation /bin/bash -c "export PYTHONPATH=/root/ManiSkill2022:$PYTHONPATH; python -m mani_skill2.evaluation.run_evaluation -e PickCube-v0 -o /root/ManiSkill2022/eval_results/PickCube-v0"
+docker exec -it maniskill2022-evaluation /bin/bash -c "export PYTHONPATH=/root/ManiSkill2:$PYTHONPATH; python -m mani_skill2.evaluation.run_evaluation -e PickCube-v0 -o /root/ManiSkill2/eval_results/PickCube-v0"
 # Finally, you can delete the container
 docker kill maniskill2022-evaluation
 ```
@@ -88,4 +88,4 @@ docker kill maniskill2022-evaluation
 
 Once you have built and pushed a docker image, you are ready to submit to the competition. Go to the competition [submissions page](https://sapien.ucsd.edu/challenges/maniskill/challenges/ms2022/submit) and give your submission a name and enter the docker image URL. Then select which track you are submitting to. Lastly, tick/untick which tasks you would like to evaluate your submission on.
 
-We **strongly recommend** you to only tick the tasks you want to evaluate on as we rate limit team submissions by the number of tasks evaluated each day. Each team is given a budget of 100 task evaluations each day. Once the number of task evaluations in a day has gone over 100, we disable submissions for your team. This budget resets every day at 8:00 AM UTC time.
+We **strongly recommend** you to only tick the tasks you want to evaluate on as we rate limit team submissions by the number of tasks evaluated each day. Each team is given a budget of 50 task evaluations each day. Once the number of task evaluations in a day has gone over 50, we disable submissions for your team. This budget resets every day at 8:00 AM UTC time.

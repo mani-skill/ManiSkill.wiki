@@ -40,13 +40,13 @@ Here is an example of how to customize the base docker image.
 FROM haosulab/maniskill2022-challenge:latest
 
 # Install additional python packages you need
-RUN conda install pytorch cudatoolkit=11.3 -c pytorch && pip install pytransform3d
+RUN conda install pytorch==1.11.0 torchvision==0.12.0 cudatoolkit=11.3 -c pytorch && pip install pytransform3d
 
 # Copy your codes (including user_solution.py) and model weights
 COPY ${YOUR_CODES_AND_WEIGHTS_IN_HOST} ${YOUR_CODES_AND_WEIGHTS_IN_CONTAINER}
 ENV PYTHONPATH ${YOUR_CODES_AND_WEIGHTS_IN_CONTAINER}:$PYTHONPATH
 ```
-
+Note that we use PyTorch 1.11.0. This is because 1.12.0 has a bug: https://github.com/pytorch/pytorch/issues/80809 
 Then, you can build your submission docker image.
 
 ```bash

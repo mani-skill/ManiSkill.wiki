@@ -68,6 +68,8 @@ We only accept the docker image the size of which is smaller than 24GB. Please r
 
 # Test the docker image locally
 
+Run the following script to test your docker image locally. If this works, it is ready for submission to the challenge.
+
 ```bash
 DOCKER_IMAGE=maniskill2022-submission
 docker run -d --rm --gpus all --name maniskill2022-evaluation \

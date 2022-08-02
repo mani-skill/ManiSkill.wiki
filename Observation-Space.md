@@ -15,7 +15,7 @@ By default, the observation space is a `gym.spaces.Dict`, a dictionary observati
   - rgb: [N, 3], colors of point cloud fused from all cameras in the world frame
 - extra: a dict of auxiliary (task) information, e.g., goal position, end-effector position.
 
-The common camera names are `base_camera` and `hand_camera`.
+Currently all environments have two camera names: `base_camera` and `hand_camera`.
 
 # Observation Mode
 There are different observation modes which determine the observation space:

@@ -32,7 +32,7 @@ python -m mani_skill2.evaluation.run_evaluation -e ${ENV_ID} -o ${OUTPUT_DIR}
 
 Install [nvidia-docker v2](https://github.com/NVIDIA/nvidia-docker) following instructions here: <https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#docker>. Note: only supports Linux; no Windows or MacOS.
 
-We provide a base image at Dockerhub: `haosulab/maniskill2022-challenge:latest`. It is based on `nvidia/cudagl:11.3.1-devel-ubuntu20.04`. The corresponding Dockerfile is at *docker/Dockerfile*.
+We provide a base image at Dockerhub: `haosulab/maniskill2022-challenge:latest`. It is based on `nvidia/cudagl:11.3.1-devel-ubuntu20.04`. The corresponding Dockerfile is at [docker/Dockerfile](https://github.com/haosulab/ManiSkill2/blob/main/docker/Dockerfile).
 
 Here is an example of how to customize the base docker image.
 
@@ -61,6 +61,8 @@ Finally, you can upload to a public docker registry (e.g., [Dockerhub](https://h
 docker tag maniskill2022-submission ${DOCKERHUB_USER_NAME}/maniskill2022-submission 
 docker push ${DOCKERHUB_USER_NAME}/maniskill2022-submission
 ```
+
+As Dockerhub's registry is public, we recommend you to create a new anonymous docker account to prevent people from finding it.
 
 We only accept the docker image the size of which is smaller than 24GB. Please refer to <https://docs.docker.com/develop/develop-images/dockerfile_best-practices/> to reduce size.
 

@@ -86,6 +86,6 @@ docker kill maniskill2022-evaluation
 
 # Online Submission
 
-Once you have built and pushed a docker image, you are ready to submit to the competition. Go to the competition [submissions page](https://sapien.ucsd.edu/challenges/maniskill/challenges/ms2022/submit) and give your submission a name and enter the docker image URL. Then select which track you are submitting to. Lastly, tick/untick which tasks you would like to evaluate your submission on.
+Once you have built and pushed a docker image, you are ready to submit to the competition. Go to the competition [submissions page](https://sapien.ucsd.edu/challenges/maniskill/challenges/ms2022/submit) and give your submission a name and enter the docker image name+tag (e.g. `USERNAME/test:latest`). Then select which track you are submitting to. Lastly, tick/untick which tasks you would like to evaluate your submission on.
 
 We **strongly recommend** you to only tick the tasks you want to evaluate on as we rate limit team submissions by the number of tasks evaluated each day. Each team is given a budget of 50 task evaluations each day. Once the number of task evaluations in a day has gone over 50, we disable submissions for your team. This budget resets every day at 8:00 AM UTC time.

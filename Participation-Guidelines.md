@@ -6,7 +6,7 @@ In brief, you need to:
 
 - Create a file named "user_solution.py", and implement a `UserPolicy` in it. An example is provided [here](https://github.com/haosulab/ManiSkill2022/tree/main/examples/submission)
 - Build a docker image, and copy "user_solution.py" and other codes as well as model weights into it.
-- Test the docker image locally, and update it to a public docker registry.
+- Test the docker image locally, give it a unique tag, and push it to a public docker registry.
 
 The evaluation script is *mani_skill2/evaluation/run_evaluation.py*. It shows how your submission will be evaluated, and you can run it locally to test whether your submission is valid. We use the same script to evaluate your online submission.
 
@@ -55,11 +55,11 @@ With the Dockerfile ready, you can build your submission docker image.
 docker build -f ${PATH_TO_YOUR_DOCKERFILE} -t maniskill2022-submission
 ```
 
-Finally, you can upload to a public docker registry (e.g., [Dockerhub](https://hub.docker.com/)).
+Finally, you can tag your image and push to a public docker registry (e.g., [Dockerhub](https://hub.docker.com/)).
 
 ```bash
 # Tag your local image before uploading it to Dockerhub
-docker tag maniskill2022-submission ${DOCKERHUB_USER_NAME}/maniskill2022-submission 
+docker tag maniskill2022-submission ${DOCKERHUB_USER_NAME}/maniskill2022-submission:test_1
 docker push ${DOCKERHUB_USER_NAME}/maniskill2022-submission
 ```
 
@@ -87,5 +87,7 @@ docker kill maniskill2022-evaluation
 # Online Submission
 
 Once you have built and pushed a docker image, you are ready to submit to the competition. Go to the competition [submissions page](https://sapien.ucsd.edu/challenges/maniskill/challenges/ms2022/submit) and give your submission a name and enter the docker image name+tag (format: `registry.hub.docker.com/USERNAME/IMG_NAME:TAG`; Do not use the `latest` tag). Then select which track you are submitting to. Lastly, tick/untick which tasks you would like to evaluate your submission on.
+
+To ensure reproducibility, we do not allow you to submit the same docker image and tag twice, we require you to give a new tag to your image before submitting. You can create a new tag as so `docker tag <image_name> <image_name>:<tag_name>`
 
 We **strongly recommend** you to only tick the tasks you want to evaluate on as we rate limit team submissions by the number of tasks evaluated each day. Each team is given a budget of 50 task evaluations each day. Once the number of task evaluations in a day has gone over 50, we disable submissions for your team. This budget resets every day at 8:00 AM UTC time.

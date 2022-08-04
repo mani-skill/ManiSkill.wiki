@@ -31,7 +31,7 @@ Pick a YCB object up and move it to a goal position.
 To download assets:
 
 ```bash
-python -m mani_skill2.utils.download --uid ycb
+python tools/download.py --uid ycb
 ```
 
 Use all models:
@@ -115,7 +115,7 @@ Protocol:
 To download assets:
 
 ```bash
-python -m mani_skill2.utils.download --uid faucet
+python tools/download.py --uid faucet
 ```
 
 Use all models:

@@ -67,12 +67,12 @@ Pick an EGAD object up and move it to a goal position.
 env = gym.make("PickSingleEGAD-v0")
 ```
 
-You can use a similar way to `PickSingleYCB` to select models. Model ids can be found in `mani_skill2/assets/mani_skill2_egad/info_pick_train_v0.json`.
+You can use a similar way as `PickSingleYCB` to select models. Model ids can be found in `mani_skill2/assets/mani_skill2_egad/info_pick_train_v0.json`.
 
 Protocol:
-- training demos: 1600 EGAD-train objects * 5 random seed
-- evaluation (training assets): a subset (100) of 1600 EGAD-train objects * 2 random seed
-- evaluation (evaluation assets): 154 hold-out EGAD objects * 2 random seed
+- training demos: 1600 EGAD-train objects * 5 random seeds
+- evaluation (training assets): a subset (100) of 1600 EGAD-train objects * 2 random seeds
+- evaluation (evaluation assets): 154 held-out EGAD objects * 2 random seeds
 
 ## PickClutter (Coming Soon)
 

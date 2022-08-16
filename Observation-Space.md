@@ -8,7 +8,7 @@ In general, the observation space is a dictionary `gym.spaces.Dict`. We list com
 - image: RGB, depth, and other images taken by cameras
   - {camera_name}:
     - rgb: [H, W, 3], `np.uint8`
-    - depth: [H, W, 1], `np.float32`. The unit is a meter.
+    - depth: [H, W, 1], `np.float32`. The unit is a meter. 0 stands for an invalid pixel (beyond the camera far).
     - camera_intrinsic: [3, 3], OpenCV convention
     - camera_extrinsic: [4, 4], OpenCV convention
 - pointcloud: 
@@ -47,5 +47,12 @@ Ground-truth segmentation can be used to generate training data for computer vis
 env = gym.make(env_id, enable_gt_seg=True)
 ```
 
-
+There will be two additional keys: *visual_seg* and *actor_seg*.
+- image:
+  - {camera_name}
+    - visual_seg: [H, W, 1], `np.uint32`. Mesh-level (part) segmentation.
+    - actor_seg: [H, W, 1], `np.uint32`. Actor-level (object) segmentation.
+- pointcloud:
+    - visual_seg: [N, 1], `np.uint32`
+    - actor_seg: [N, 1], `np.uint32`
 

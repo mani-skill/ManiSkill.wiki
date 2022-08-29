@@ -92,21 +92,7 @@ Plug a charger into a receptacle (horizontally).
 env = gym.make("PlugCharger-v0")
 ```
 
-# Experimental
-
-## PandaAvoidObstacles-v0
-
-Move the end-effector of Panda to reach a goal pose. There are obstacles in the scene.
-
-To download assets:
-
-```bash
-python tools/download.py --uid avoid_obstacles
-```
-
-```python
-env = gym.make("PandaAvoidObstacles-v0")
-```
+# Stationary Manipulation
 
 ## TurnFaucet-v0
 
@@ -135,3 +121,21 @@ env = gym.make("TurnFaucet-v0", model_ids=["5001", "5002"])
 ```
 
 Model ids can be found in `mani_skill2/assets/partnet_mobility/meta/info_faucet_train.json`.
+
+# Mobile Manipulation
+
+# Misc
+
+## PandaAvoidObstacles-v0
+
+Move the end-effector of Panda to reach a goal pose. There are obstacles in the scene.
+
+To download assets:
+
+```bash
+python tools/download.py --uid avoid_obstacles
+```
+
+```python
+env = gym.make("PandaAvoidObstacles-v0")
+```

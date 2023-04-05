@@ -1,3 +1,3 @@
-Welcome to the ManiSkill2 wiki!
+This wiki page is obsolete.
 
-Please check the directory on the right to find discussions of topics you are interested in.
+Please visit https://haosulab.github.io/ManiSkill2/ 
